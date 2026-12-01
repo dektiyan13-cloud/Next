@@ -19,8 +19,14 @@ import kotlin.concurrent.thread
 
 class CaptureService : Service() {
     companion object {
-        const val ACTION_RESULT="com.pijar.assistant.RESULT", EXTRA_RESULT="result", EXTRA_STATUS="status"
-        const val EXTRA_RESULT_CODE="resultCode", EXTRA_DATA="data", EXTRA_DETAIL="detail", EXTRA_ENDPOINT="endpoint", EXTRA_KEY="key"
+        const val ACTION_RESULT="com.pijar.assistant.RESULT"
+        const val EXTRA_RESULT="result"
+        const val EXTRA_STATUS="status"
+        const val EXTRA_RESULT_CODE="resultCode"
+        const val EXTRA_DATA="data"
+        const val EXTRA_DETAIL="detail"
+        const val EXTRA_ENDPOINT="endpoint"
+        const val EXTRA_KEY="key"
         private const val CHANNEL="pijar_capture"
     }
     private var projection: MediaProjection?=null
